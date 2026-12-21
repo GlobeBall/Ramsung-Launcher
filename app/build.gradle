@@ -1,7 +1,7 @@
 plugins { id 'com.android.application' }
 android {
     namespace 'com.globeball.ramsunglauncher'
-    compileSdk 35
+    compileSdk 33
     defaultConfig {
         applicationId 'com.globeball.ramsunglauncher'
         minSdk 23
