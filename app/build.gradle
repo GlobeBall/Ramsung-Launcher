@@ -1,11 +1,11 @@
 plugins { id 'com.android.application' }
 android {
     namespace 'com.globeball.ramsunglauncher'
-    compileSdk 33
+    compileSdk 27
     defaultConfig {
         applicationId 'com.globeball.ramsunglauncher'
         minSdk 23
-        targetSdk 28
+        targetSdk 27
         versionCode 1
         versionName '1.0'
     }

@@ -20,6 +20,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '7.6.4'
+      - name: Set up Android SDK 27
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platforms;android-27 build-tools;30.0.3'
       - name: Build debug APK
         run: gradle assembleDebug
       - name: Upload APK
